@@ -1,12 +1,26 @@
-# Sui MEV Bot
+<p align="center">
+  <img src="logo.png" alt="Sui MEV Bot by Nine Stars Group" width="100%" />
+</p>
 
-A bot for extracting MEV (Maximal Extractable Value) opportunities on the Sui blockchain.
+<h2 align="center">Sui MEV Bot — Demonstration Version</h2>
+
+<p align="center">
+  Intelligent search and execution for MEV (Maximal Extractable Value) opportunities on the Sui blockchain.
+</p>
+
+<p align="center">
+  <strong>Contact</strong> ·
+  <a href="mailto:groupofstars36145@gmail.com">Email</a> ·
+  <a href="https://ninestarsgroup.infinityfree.me/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/company/nine-stars-group/">LinkedIn</a>
+</p>
 
 ## Features
 
-- Automated MEV strategies for supported DEXs and protocols
-- Relay service for mempool transaction forwarding
-- Easy configuration and setup
+- Automated MEV strategies across leading Sui DEXs and protocols
+- High-performance relay for mempool transaction forwarding
+- Modular design, easy configuration and setup
+- Built by Nine Stars Group for research, prototyping, and PoC demonstration
 
 ## Supported Protocols
 
@@ -20,6 +34,8 @@ A bot for extracting MEV (Maximal Extractable Value) opportunities on the Sui bl
 - Turbos
 - Deepbook
 - Shio
+
+> Note: This repository is a demonstration version intended for research and evaluation. For production-grade access, commercial licensing, integrations, or partnerships, please reach out via the contact details below.
 
 ## Getting Started
 
@@ -53,4 +69,8 @@ You can configure additional options via CLI flags or environment variables. See
 
 Pull requests and issues are welcome! Please open an issue to discuss your ideas.
 
-##
+## License
+
+Demonstration License — non-production, research-only use. All rights reserved by Nine Stars Group.
+
+For commercial usage, enterprise deployments, bespoke strategies, or priority support, please contact us (see Contact section) to obtain a commercial license and partnership terms.
